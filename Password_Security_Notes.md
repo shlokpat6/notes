@@ -1,0 +1,55 @@
+# Password Security
+### Passwords
+- The weakest form of security
+    - Anyone can guess weak passwords manually or via code to brute force numbers
+    - If your password is leaked, hackers could try that password across platforms you may use, seeing if your reused it
+        - Called credential surfing
+- Best practices
+    - Never resuse passwords
+    - Use a strong password(atleast 12-16 characters with a mix of numbers, letters, and special characters)
+        - Can still get hacked, but will require more effort from hackers
+    - Use a password manager
+        - Will generate a totally unique and long password for every service and will save them into a vault that can only be accessed via a password
+        - Easiest way to do this is to use the built-in one in your browser or iCloud Keychain and others
+            - Real downside is it's only usable on that browser or device
+        - Another option is to use dedicated password managers like Proton Pass
+            - Has a free option
+            - Can you across platforms
+### Two Factor Authentication/ Multi-factor Authentication
+    - Adds an additional layer of security
+        - Even if the hacker got your username and password, they'll still need this code
+    - Three ways to set up
+        - SMS
+            - You'll be texted a code
+            - Weakest form
+                - Text messages can be intercepted via a swim swap attack
+        - Authenticator apps on your phone
+            - Will generate a fresh 6 digit code locally every 30 seconds or so for each service set up on it
+            - Services like google authenticator, microsoft authenticator
+            - Proton pass has one built in as well
+        - Hardware key
+            - A physical usb key that generates a code
+            - Requires purchasing one and is usually only needed for ultra-sensitive systems
+    - Best practice
+        - Make sure to atleast have this setup for your email because it acts as a doorway into so many services
+        - Most services now require this to be setup by default
+### Passkeys
+    - Usually you'll be prompted to setup a passkey when you create an account with a service, but you can also do it later in their settings
+    - When you create a passkey for a serice, you're creating a key pair - one private and one public
+        - The public key sits with the service on their servers
+        - The private keys are saved via the OS platform authenticator — iCloud Keychain on macOS/ios and Windows Hello on Windows
+            - You can manage passkeys for Windows in windows settings and for apple devices within the passwords app
+    - When you go to login to that service again, the two keys have to do a "handshake" that proves it's you
+        - And the passkey is only used to do that handshake during signin after you unlock it via a face scan, fingerprint read, or pin
+            - The fingerprint or PIN doesn’t get sent to the service
+            - It just unlocks the passkey locally
+    - So every service gets a unique passkey pair
+    - You don't have to select the specific passkey during login, the OS manager does that automatically
+    - Some complications when you try logging in from different devices
+        - If you're using devices of the same platform(ios, windows, google, etc) and have the same accounts signed in, then the passkeys should sync
+        - But if you're using cross-platform devices, then you have three options
+            - Create a new passkey for the new device
+                - You can have multiple passkeys for the same service
+            - A third party passkey manager
+            - The "sign in on another device" option if it's available
+                - Will prompt you to scan a qr code which then starts the sign in process on whichever of the two devices has the passkey
