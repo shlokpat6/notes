@@ -4,10 +4,11 @@
     - Sometimes notes might look incomplete just due to the nature of the topic. While I try to add code snippets where I can, some things are tricky to add in written form. In the future, I'll embed screenshots. 
 - If you notice anything looks off or incorrect, reach out at shlokpat6@gmail.com. Just mention this repo, the specific page(s) and what needs to be corrected or added. 
 - I've listed the content in order that I found best to learn in, but skip around as needed
-- Note all the notes are present that are listed in the content section, but I just wanted an outline.
+- Note, not all the notes are present that are listed in the content section, but I just wanted an outline.
 
 ## Content
 - Computer Hardware
+- Password Security
 - Computer Architecture
 - AI Chatbots
 - Prompt Engineering
@@ -54,6 +55,10 @@
 - Curl Command Unix
 - Python Requests Library
 - FastAPI
+- Database Design
+- SQL
+- PostgreSQL
+- SQLite
 - Local AI
     - Ollama
     - LM Studio
@@ -80,10 +85,6 @@
 - Javascript
 - Astro
 - Netlify
-- SQL 
-    - Postgresql
-    - Supabase
-    - sqllite
 - Amazon Web Services
 
 ## Future plans
@@ -103,7 +104,6 @@
 
 ### Not necessary, but useful
 - SDKs
-- Vercel
 - Bash Scripting
 
 ### Machine learning topics
