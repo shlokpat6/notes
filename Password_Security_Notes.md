@@ -1,8 +1,8 @@
 # Password Security
 ### Passwords
 - The weakest form of security
-    - Anyone can guess weak passwords manually or via code to brute force numbers
-    - If your password is leaked, hackers could try that password across platforms you may use, seeing if your reused it
+    - Anyone can guess weak passwords manually or via brute force code
+    - If your password is leaked, hackers could try that password across platforms you may use, seeing if you reused it
         - Called credential surfing
 - Best practices
     - Never resuse passwords
@@ -14,15 +14,16 @@
             - Real downside is it's only usable on that browser or device
         - Another option is to use dedicated password managers like Proton Pass
             - Has a free option
-            - Can you across platforms
-### Two Factor Authentication/ Multi-factor Authentication
+            - Can use across platforms
+### Two Factor Authentication
     - Adds an additional layer of security
+        - After you enter the password, you'll be prompted to enter a code
         - Even if the hacker got your username and password, they'll still need this code
     - Three ways to set up
         - SMS
             - You'll be texted a code
             - Weakest form
-                - Text messages can be intercepted via a swim swap attack
+                - Text messages can be intercepted via a sim swap attack
         - Authenticator apps on your phone
             - Will generate a fresh 6 digit code locally every 30 seconds or so for each service set up on it
             - Services like google authenticator, microsoft authenticator
@@ -33,23 +34,28 @@
     - Best practice
         - Make sure to atleast have this setup for your email because it acts as a doorway into so many services
         - Most services now require this to be setup by default
+    - 2FA is a subset of Multi-factor-authenication (MFA)
+        - MFA means using 2 or more forms of authentication
 ### Passkeys
-    - Usually you'll be prompted to setup a passkey when you create an account with a service, but you can also do it later in their settings
-    - When you create a passkey for a serice, you're creating a key pair - one private and one public
+    - As of the last few years, you'll usually be prompted to setup a passkey when you create an account with a service, but you can also do it later in their settings
+    - When you create a passkey for a service, you're creating a key pair - one private and one public
         - The public key sits with the service on their servers
         - The private keys are saved via the OS platform authenticator — iCloud Keychain on macOS/ios and Windows Hello on Windows
             - You can manage passkeys for Windows in windows settings and for apple devices within the passwords app
-    - When you go to login to that service again, the two keys have to do a "handshake" that proves it's you
+        - As part of creating a passkey, you'll be asked to add biometric(fingerprint, faceid) or pincode to protect the passkey from being used by anyone
+    - When you go to login to that service again, you'll be prompted to use your passkey by your passkey manager
+        - The two keys have to do a "handshake" that proves it's you
         - And the passkey is only used to do that handshake during signin after you unlock it via a face scan, fingerprint read, or pin
             - The fingerprint or PIN doesn’t get sent to the service
             - It just unlocks the passkey locally
     - So every service gets a unique passkey pair
-    - You don't have to select the specific passkey during login, the OS manager does that automatically
-    - Some complications when you try logging in from different devices
-        - If you're using devices of the same platform(ios, windows, google, etc) and have the same accounts signed in, then the passkeys should sync
+    - Some complications arise when you try logging in from devices different than the one where the passkey was created
+        - If you're using devices of the same platform(ios, windows, google, etc) and have the same OS accounts signed in across them, then the private passkeys should sync
         - But if you're using cross-platform devices, then you have three options
             - Create a new passkey for the new device
                 - You can have multiple passkeys for the same service
             - A third party passkey manager
+                - This can save the private key, which will then allow it to be used across any device which has the passkey manager installed
+                - Ex. Proton Pass
             - The "sign in on another device" option if it's available
-                - Will prompt you to scan a qr code which then starts the sign in process on whichever of the two devices has the passkey
+                - Will prompt you to scan a qr code with your phone which then starts the sign in process on whichever of the two devices has the passkey
