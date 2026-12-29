@@ -25,10 +25,10 @@
             - Development loops through planning, risk analysis, engineering, and evaluation
             - Each loop produces a more complete product
             - Earlier loops are the riskiest(technical feasability, cost, unclear requirements), but the product becomes more clear over loops
-            - Heavely documented and process heavy with risk analysis at every cycle
+            - Heavily documented and process heavy with risk analysis at every cycle
             - Best for large, expensive, high risk projects
     - Interative/ Agile
-        - Agile is the philosopy here, not a actual method
+        - Agile is the philosopy here, not an actual method
             - Emphasizes short cycles, working software, customer collaboration, and responding to change
             - Basically, pick a small set of features → requirements, design, build, test, and release for those features → learn from feedback → repeat with the next set
             - Best for projects where requirements evolve
