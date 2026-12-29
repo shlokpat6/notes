@@ -16,13 +16,13 @@
                 - even spaces/newline patterns
         - It generates a list of possible tokens
         - It then looks at the preceding text and assigns probabilities to these possible next tokens
-            - Then it picks one (sometimes the highest-probability one, sometimes a more varied choice depending on settings like temperature).
+            - Then it picks one (sometimes the highest-probability one, sometimes a more varied choice depending on settings like temperature)
     - Then it gives an output via a long stream of tokens
         - So you give input tokens, and it gives output tokens
-    - By default, most LLMs will not use past chats for context to help with predicting
+    - By default, most LLMs will not use past chats for additional context to help with predicting
         - We have to enable that part in the settings of the chatbot
         - It will only use the previous messages in the current chat as part of its context
-    - Understand how memory works for LLMs
+    - How memory works for LLMs
         - There is no memory
         - The LLM is receiving all previous messages, other chats(if enabled), the system prompt, and your current prompt each time you press send
             - We just see the prompt, but the LLM is getting all this info in the background every time we send a prompt
@@ -33,12 +33,12 @@
                         - These existing values don't change change each time a new token is added, so those values can be saved
                             - Each time a response is generated, it appends the kv values of the user's prompt and the new output to the existing kv cache
                             - So the model only has to work hard for the current prompt
-                                - So it's response speed remains roughly consistent across messages
-        - This other injected information alongside your prompt is called context
+                                - So its response speed remains roughly consistent across messages
+        - All this other injected information alongside your prompt is called context
 - Context, specificity, and structure directly shape predictions
-    - More relevant context and clearer instructions→ more relevant and consistent outputs
+    - More relevant context and clearer instructions lead to more relevant and consistent outputs
 - Streering vs commanding
-    - Commanding is worse- you’re telling it to do something, but without guiding it in a direction
+    - Commanding is worse- you’re telling the model to do something, but without guiding it in a direction
     - Steering is better
 - Best prompting techniques
     - Be specific and set the scene
@@ -51,7 +51,6 @@
     - Chain of thought(CoT)
         - Ask the model to reason step by step before giving final answer
             - Reduces errors on logic, math, multi-step planning, and comparisons
-        - Some models like planning or reasoning models do this by default
     - Structured output
         - Ask the model to provide the output in some format(like JSON, table, XML, markdown, etc) and giving an example of what you want
             - The point is that you then have something you can parse and use in code or docs rather than some random markdown format that the LLMs normally give that you then have to format yourself
@@ -66,11 +65,12 @@
     - Advanced strategies
         - System vs User Prompts
             - System prompt: sets identity, rules, and style
-                - Basically, we’re telling the LLM to always behave this way when it’s responding
+                - Basically, we’re telling the LLM to always behave this way across all conversations when it’s responding
                 - Saves us from always having to tell it to behave this way
-                - LLMs will often come packaged with system prompts that make it usable for specific tasks- like cursor for development
-                - For ChatGPT, we have personalization that somewhat works like this
-            - User prompt: The actual request
+                - LLMs will often come packaged with system prompts that make it usable for specific tasks
+                - For ChatGPT, we have personalization in the settings that lets us set this
+            - User prompt
+                - The actual request
         - Prompt chaining
             - Break complex tasks into multiple steps and use the output of the previous step in the next step’s prompt
             - Improves reliability and makes it easier to fix or improve one step at a time
