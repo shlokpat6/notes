@@ -12,8 +12,8 @@
     - When you activate WSL, you actually have two completely different file systems running at the same time
         - Windows uses NTFS, living on your actual physical drive
         - Each Linux distribution in WSL has its own file system, and it's stored as a virtual disk image (a .vhdx file) on your Windows drive
-            - It's a complete, real Linux file system layout, identical to what you’d find on a Ubuntu system
-    - They're separate, but WSL bridges them so you can cross between them:
+            - It's a complete, real Linux file system layout, identical to what you’d find on a standalone Ubuntu system
+    - They're separate, but WSL bridges them so you can cross between them
         - From Linux, you can access Windows files at `/mnt/c/`
         - From Windows, you can access Linux files via `\\\wsl$\Ubuntu\` in file explorer
     - From a user perspective, running WSL2 is as simple as opening the Ubuntu CLI through windows terminal
