@@ -1,25 +1,30 @@
 # Notes
-- This repository contains my notes from my journey as a developer. It also gives me a chance to work on my Markdown :). Hopefully you find the info here useful as well! 
-- Some notes might be incomplete, but I'll be updating files and adding to this repo as I continue to learn.
-    - Sometimes notes might look incomplete just due to the nature of the topic. While I try to add code snippets where I can, some things are tricky to add in written form. In the future, I'll embed screenshots. 
-- If you notice anything looks off or incorrect, reach out at shlokpat6@gmail.com. Just mention this repo, the specific page(s) and what needs to be corrected or added. 
+- This repository contains my notes from my journey as a developer
+    - It also gives me a chance to work on my Markdown :)
+    - Hopefully you find the info here useful as well! 
+- Some notes might be incomplete, but I'll be updating files and adding to this repo as I continue to learn
+    - I've added emojis next to each topic to indicate whether that topic has a complete notesheet or not
+- If you notice anything looks off or incorrect, reach out at shlokpat6@gmail.com
+    - Just mention this repo, the specific page(s) and what needs to be corrected or added 
 - I've listed the content in order that I found best to learn in, but skip around as needed
-- Note, not all the notes are present that are listed in the content section, but I just wanted an outline.
+    - You don't need to know everything here to be a good developer, but if you're into technology, then you'll natually be drawn to these topics like I am
 
 ## Content
-- Computer Hardware
-- Password Security
-- Computer Architecture
-- AI Chatbots
-- Prompt Engineering
-- Whisper Flow
-- Software Development Lifecycle
-- SDLC Methodologies
-- Scrum in Detail
-- Software Engineering Principles
-- Operating Systems
-- Windows Environment Variables
-- Command Line Interface
+✅ Done · 🚧 Incomplete · ❌ Missing
+- 🚧 Computer Hardware
+- ✅ Password Security
+- ❌ Computer Architecture
+- ✅ AI Chatbots
+- ✅ Prompt Engineering
+- ✅ Wispr Flow
+- ✅ Software Development Lifecycle
+- ✅ SDLC Methodologies
+- ✅ Scrum in Detail
+- ✅ Software Engineering Principles
+- ❌ Operating Systems
+- ✅ Windows Environment Variables
+- ✅ Command Line Interface
+- Linux
 - Unix Commands
 - Secure Shell
 - Windows Subsystem For Linux
