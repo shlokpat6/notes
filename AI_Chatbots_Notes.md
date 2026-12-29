@@ -1,7 +1,7 @@
 # AI Chatbots
 - AI chatbots like Claude, ChatGPT, Grok, and Gemini are computer programs that you can converse with via natural language
-    - Unlike traditional chatbots, which just querie business rules for their responses, these can understand questions, have conversations, provide information, solve problems, and generate things
-        - Like a personal assistant that are always available and knowledgeable across the board
+    - Unlike traditional chatbots, which just querie business rules(if-then statements) for their responses, these can understand questions, have conversations, provide information, solve problems, and generate things
+        - Like a personal assistant that is always available and knowledgeable across the board
 - You can use them to do all sorts of tasks
     - Teach you something
     - Write something
@@ -13,9 +13,11 @@
     - Give you code snippets
     - Troubleshoot issues
     - And more!
-- You don't need to be a developer to use them - just type a prompt in english as you would to an assistant, press enter, and get back a response
+- You don't need to be a developer to use them - just type a prompt in english, press enter, and get back a response
+    - A prompt is anything that you write than gets a response from the chatbot
+        - It can be a question, statement, file upload etc.
 - There are many competing AI chabots from many providers
-    - The most popular are-
+    - The most popular are
         - ChatGPT
             - By OpenAI
         - Claude
@@ -29,23 +31,27 @@
     - The UI for each will look similar
         - There is a chat bar where you can type or speak out your prompt
             - There might be an option to upload files
-        - You can create new chats and manage them
-            - Good to isolate information, as the AI could be skewed by existing information in a chat
-                - That "memory" within a chat is called context- basically it's all the information sent back and forth throughout the chat, so the chatbot has context
+                - Useful if you want the AI to analyze, edit, or gain knowledge from your document
+        - You can create new chats and manage them typically from the sidebar on the left
+            - Good for isolating conversations, as the AI's memory and responses could be skewed by existing information in a chat
+                - That "memory" within a chat is called context- basically it's all the information sent back and forth throughout the chat
+                - The AI doens't have memory like we do- it relys on having the entire chat history present so that it can re-read it before forming a new response to your prompt
     - The most popular chatbots are general purpose, meaning they can perform a variety of tasks and are knowledgable in multiple areas
         - That breadth of knowledge can come at the expense of depth in some things
             - So other smaller providers have models which are suited for specific tasks
     - Within a chatbot, you can often select different models
         - The is the part that actually comprehends your prompts and outputs and answer
+            - The models from the big labs are called frontier models, as typically they are the most advanced
         - The GUI that you interact with is just some wrapper code that makes the model usuable
+        - Together, that wrapper code, the gui, and the model make up the chatbot
         - Some models are more powerful or better at specific tasks
         - Some are free, others are paid
     - You do not need to use every chatbot
         - Pick one(they generally perform the same on everyday tasks)
-        - You may want to switch back and forth to bypass the context window limits
+        - You may want to switch back and forth to bypass the context window limits if you're using the free tier
             - Each chatbot has a certain amount of cumulative messages that can be sent back and forth between you and your chatbot
                 - Once you hit that limit, you will lose access to certain features like image or file upload, or be unable to chat for a certain amount of time
-            - In that scenario, you can use another service and go back to the other when the chat pause is over
+            - In that scenario, you can use another chatbot and go back to the other chatbot when the chat pause is over
     - Regardless of the company backing them, these chatbots are available through multiple mediums
         - Website
         - Mobile apps
@@ -56,10 +62,11 @@
         - They are practically the same despite the different mediums
             - Only difference is what they have access to
                 - Desktop chatbots have access to your filesystem
-                - Desktop versions also give you access to other integrated agentic services like claude code, codex, claude cowork, etc.
+                - Desktop versions also give you access to other integrated agentic services like claude code, codex, claude cowork for the claude chatbot
+        - Your conversations/chats also persist across mediums assuming you are logged in
 - Newer chatbots have the ability to integrate connectors and tools
     - This basically gives them access to external services(like google drive) where they can perform actions based on your prompts
-    - Without these connectors, your chatbot would act as an isolated unit, relying on its own knowledge base and web search if needed
+    - Without these connectors, your chatbot would act as an isolated unit, relying on its own knowledge base and web search if needed but it could not perform actions or access much external information
         - That would be fine if all you want is a q/a session
     - There are many connectors available from major providers that give access to their services
         - Ex. There's a google drive connector, so the chatbot can create and interact with documents
@@ -69,7 +76,7 @@
         - These are generally free with some of their base models, but the higher models require a subscription
     - Agentic options
         - Some of the major providers and many others have agentic ai services
-            - Agentic AI means that the bot can get a goal, and plan what to do, and repeatedely work towards it until it's done
+            - Agentic AI means that the bot can take a goal, plan what to do, and repeatedely work towards it until it's done
             - Anthropic
                 - Claude Code
                     - Agentic tool for developers
@@ -107,6 +114,7 @@
         - Make up facts or sources
         - Provide outdated information
         - Sound confident even when they're wrong
+            - Called hallucination
     - For important matters involving money, health, legal, and major decisions, verify their answers via credible sources
 - Like with anything on the internet, do not provide private information, passwords, financial account numbers, or senstive personal details
 - Chatbots need good prompts to be effective and efficient
